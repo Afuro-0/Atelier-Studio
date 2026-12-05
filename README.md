@@ -94,6 +94,8 @@ A modern drawing application for creating, editing, and exporting digital artwor
 | F | Paint Bucket |
 | H | Shapes |
 | T | Text |
+| G | Grab |
+| C | Crop |
 
 ### 9. General Application
 
