@@ -2,7 +2,7 @@
 
 A modern drawing application for creating, editing, and exporting digital artwork.
 
-![Atelier Studio interface]atelier-studio-ui.jpeg)
+![Atelier Studio interface](atelier-studio-ui.png)
 
 ## Features
 
