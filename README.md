@@ -2,7 +2,7 @@
 
 A modern drawing application for creating, editing, and exporting digital artwork.
 
-![Atelier Studio interface](Atelier-Preview.png)
+![Atelier Studio interface]atelier-studio-ui.jpeg)
 
 ## Features
 
@@ -16,6 +16,8 @@ A modern drawing application for creating, editing, and exporting digital artwor
 - **Paint Bucket:** Smoothly fills areas without halos around line edges. Supports active-layer-only or all-layers filling.
 - **Shapes:** Square, Triangle, Circle and Line. Supports filled or outlined shapes. Hold Shift for perfect proportions or 45° lines.
 - **Text:** Add canvas text with Sans, Serif, Mono and Handwritten fonts, plus Bold and Italic.
+- **Grab:** Drag to move everything on the active layer, such as a pasted image.
+- **Crop:**  **Rectangle** and **Lasso**. Cuts out the selection and switches to Grab so you can move it right away. Resize with the corners, **Enter** to place, **Esc** to put it back. 
 
 ### 2. Brush Size
 
@@ -27,7 +29,7 @@ A modern drawing application for creating, editing, and exporting digital artwor
 - Automatically hidden for the Paint Bucket.
 
 ### 3. Color & Appearance
-
+- **Square color picker**: pick any color visually and it saves itself to your swatches.
 - Seven preset colors: Black, White, Blue, Green, Purple, Red and Yellow.
 - HEX input supporting `#RGB` and `#RRGGBB`.
 - Live HEX validation and copy button.
@@ -102,6 +104,7 @@ A modern drawing application for creating, editing, and exporting digital artwor
 - Dark-themed interface.
 - 1100 × 720 px canvas.
 - Clear button affects the active layer only.
+- **Zoom and pan**: up to 800%, with Ctrl + scroll, a zoom bar and Space-drag panning
 
 ## Download
 
@@ -124,3 +127,5 @@ Suggestions may be considered for future releases, but implementation is not gua
 Atelier Studio is free to use for personal and commercial purposes. Content you create with the application belongs to you, and you may use, publish, distribute, or sell that content.
 
 See the [LICENSE](LICENSE) file for the full terms.
+
+> Windows may show a "Windows protected your PC" warning because the app is not code-signed yet. Click **More info**, then **Run anyway**.
